@@ -10,7 +10,7 @@ Power BI
   rate, demographics, retention trends
 
 ## Dashboard Preview
-![Dashboard](screenshots/dashboard-main.png)
+![Churn Dashboard](screenshots/dashboard-main.png)
 
 ## Key Insights
 
